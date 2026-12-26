@@ -56,6 +56,8 @@ targets:
 schemes:
   APM44Bridge:
     build:
+      # XcodeGen 2.47 and later default to the run destination's architecture only; releases are universal.
+      buildArchitectures: useTargetSettings
       targets:
         APM44Bridge: all
     test:
